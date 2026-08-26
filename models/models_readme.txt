@@ -1,0 +1,1 @@
+Please download the shibing624/text2vec-base-chinese-paraphrase model from HuggingFace and place the files in this directory.

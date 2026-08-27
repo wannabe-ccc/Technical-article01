@@ -20,6 +20,7 @@ Technical-article01/
 ├── 2_hac_clustering.py        # Step 2: Hierarchical Agglomerative Clustering (Ward)
 ├── 3_pca_visualization.py     # Step 3: PCA dimensionality reduction & scatter plot
 ├── requirements.txt            # Python dependencies
+├── Summary of metrics for the overall network and subnetworks.xlsx   # Complex network metrics summary (Data file)
 ├── README.md                   # This file
 ├── data_sample/                # Sample input data for demonstration
 │   ├── data_readme.txt        # Data availability note
@@ -38,6 +39,7 @@ Technical-article01/
 | `1_knowledge_embedding.py` | Loads the `text2vec-base-chinese-paraphrase` model, reads entity text files (one entity per line), encodes them into 768-dimensional vectors, and saves the result as a CSV file. |
 | `2_hac_clustering.py` | Reads a feature matrix (`.xlsx`), standardizes features, performs HAC with the Ward linkage method using a distance threshold, evaluates clustering quality via the Silhouette score, and exports labeled results. |
 | `3_pca_visualization.py` | Takes the clustered feature matrix, reduces dimensionality to 2D via PCA, and generates a high-resolution (300 DPI) scatter plot colored by cluster index. |
+| `Summary of metrics for the overall network and subnetworks.xlsx` | A data file containing the summary of metrics for the overall network and subnetworks (complex network indicators). **Note:** This is a data reference file, not executable code. |
 | `requirements.txt` | Lists all required Python packages: `pandas`, `numpy`, `matplotlib`, `scikit-learn`, `scipy`, `text2vec`, `openpyxl`. |
 | `data_sample/` | Contains a small subset of entity texts and a pre-computed feature matrix for testing the pipeline without the full dataset. |
 | `models/` | Intended to hold the downloaded `shibing624/text2vec-base-chinese-paraphrase` model files. |
@@ -133,6 +135,9 @@ output/
 ├── clustering_results.xlsx   # Entity IDs, cluster labels, and original features
 └── pca_visualization.png     # 2D PCA scatter plot colored by cluster
 ```
+### 6. Description of the indicators of weighted complex networks
+
+`Summary of metrics for the overall network and subnetworks.xlsx` file is independent of the previous pipeline and only presents various indicators of the nodes in weighted complex networks. The indicators included in the file are degree, out-degree, in-degree, strength, out-strength, in-strength, and betweenness centrality. Tables in original paper only shows the top 3 nodes for each indicator value. Therefore, this file can better assist readers in understanding the development of the results and discussions presented in the article.
 
 ### Troubleshooting
 
